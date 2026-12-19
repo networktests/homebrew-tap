@@ -1,6 +1,6 @@
 cask "networktests-monitor" do
-  version "1.1.1"
-  sha256 "075325b4ba9a9c2eaac10a48f9ec99cdba245f9db9243a3c6eaebf218346cc7b"
+  version "1.1.2"
+  sha256 "45774b46846f4b5ab29c319453c6f32d7691ce4058f5c689ba98ac1876ab50f0"
 
   url "https://github.com/networktests/networktests/releases/download/v#{version}/NetworkTests-Monitor-#{version}.pkg"
   name "NetworkTests Monitor"
